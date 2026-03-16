@@ -2,10 +2,8 @@
 title: "IS428-VA4BIProject"
 ---
 
-This is a Quarto website.
+Overview
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+Mini Case
 
-```{r}
-1 + 1
-```
+Methodology
